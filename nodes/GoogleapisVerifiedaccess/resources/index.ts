@@ -1,0 +1,1 @@
+export { challengeDescription } from './challenge';
